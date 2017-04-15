@@ -51,4 +51,3 @@ Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
     $ cd .../fsl-release-bsp/fsl-imx-x11/
     $ rsync -avzhe ssh --progress tmp/deploy/rpm/* root@www.dynamicdevices.co.uk:/var/www/vhosts/dynamicdevices/dynamicdevices.co.uk/httpdocs/subdomains/packages
-
