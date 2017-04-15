@@ -37,7 +37,27 @@ Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
       ${BSPDIR}/sources/meta-mono \  
     "`
 
-- Add project apps [tbd]
+- Add project apps e.g.
+
+    $ cd .../fsl-release-bsp/sources
+    $ git clone git@git.assembla.com:geneva-micro-systems.meta-geneva.git
+Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
+
+    BBLAYERS = " \  
+      ${BSPDIR}/sources/poky/meta \  
+      ${BSPDIR}/sources/poky/meta-poky \  
+      \  
+      ${BSPDIR}/sources/meta-openembedded/meta-oe \  
+      ${BSPDIR}/sources/meta-openembedded/meta-multimedia \  
+      \  
+      ${BSPDIR}/sources/meta-fsl-arm \  
+      ${BSPDIR}/sources/meta-fsl-arm-extra \  
+      ${BSPDIR}/sources/meta-fsl-demos \  
+      \  
+      ${BSPDIR}/sources/meta-mono \  
+      \  
+      ${BSPDIR}/sources/meta-geneva-apps \  
+    "`
 
 - Build release image for SD card
 
