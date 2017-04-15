@@ -20,7 +20,26 @@ We're currently basing off the X11 distro and building for solo/dl
 
 -- Add meta-mono [tbd]
 
--- Add project apps [tbd]
+`cd .../fsl-release-bsp/sources`
+`git clone git://git.yoctoproject.org/meta-mono`
+
+Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
+
+`BBLAYERS = " \`
+`  ${BSPDIR}/sources/poky/meta \`
+`  ${BSPDIR}/sources/poky/meta-poky \`
+`  \`
+`  ${BSPDIR}/sources/meta-openembedded/meta-oe \`
+`  ${BSPDIR}/sources/meta-openembedded/meta-multimedia \`
+`  \`
+`  ${BSPDIR}/sources/meta-fsl-arm \`
+`  ${BSPDIR}/sources/meta-fsl-arm-extra \`
+`  ${BSPDIR}/sources/meta-fsl-demos \`
+`  \`
+`  ${BSPDIR}/sources/meta-mono \`
+`"`
+
+- Add project apps [tbd]
 
 - Build release image for SD card
 
@@ -28,5 +47,8 @@ We're currently basing off the X11 distro and building for solo/dl
 
 - Build package-index
 
+`bitbake package-index`
+
 - Synchronise to server
+
 
