@@ -16,7 +16,7 @@ We're currently basing off the X11 distro and building for solo/dl
 
 - Add extra layers [tbd]
 
--- Add meta-mono [tbd]
+-- Add meta-mono
 
     $ cd .../fsl-release-bsp/sources
     $ git clone git://git.yoctoproject.org/meta-mono
@@ -40,7 +40,7 @@ Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 - Add project apps e.g.
 
     $ cd .../fsl-release-bsp/sources
-    $ git clone git@git.assembla.com:geneva-micro-systems.meta-geneva.git
+    $ git clone git@github.com:DynamicDevices/meta-geneva-apps.git
 
 - Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
