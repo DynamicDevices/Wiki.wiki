@@ -41,12 +41,14 @@ Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
 - Build release image for SD card
 
-`bitbake fsl-image-qt5`
+`$ bitbake fsl-image-qt5`
 
 - Build package-index
 
-`bitbake package-index`
+`$ bitbake package-index`
 
 - Synchronise to server
 
+`$ cd .../fsl-release-bsp/fsl-imx-x11/`
+`$ rsync -avzhe ssh --progress tmp/deploy/rpm/* root@www.dynamicdevices.co.uk:/var/www/vhosts/dynamicdevices/dynamicdevices.co.uk/httpdocs/subdomains/packages`
 
