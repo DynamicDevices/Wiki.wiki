@@ -10,7 +10,7 @@ At the time of writing this is in [fsl-yocto-L4.1.15_2.0.0-ga](http://www.nxp.co
 
 We're currently basing off the X11 distro and building for solo/dl
 
-`DISTRO=fsl-imx-x11 MACHINE=imx6solosabresd source fsl-setup-release.sh -b fsl-imx-x11`
+`$ DISTRO=fsl-imx-x11 MACHINE=imx6solosabresd source fsl-setup-release.sh -b fsl-imx-x11`
 
 - Add custom configuration to local.conf [tbd]
 
@@ -18,8 +18,8 @@ We're currently basing off the X11 distro and building for solo/dl
 
 -- Add meta-mono [tbd]
 
-`cd .../fsl-release-bsp/sources`
-`git clone git://git.yoctoproject.org/meta-mono`
+    $ cd .../fsl-release-bsp/sources
+    $ git clone git://git.yoctoproject.org/meta-mono
 
 Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
