@@ -41,7 +41,8 @@ Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
     $ cd .../fsl-release-bsp/sources
     $ git clone git@git.assembla.com:geneva-micro-systems.meta-geneva.git
-Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
+
+- Add the layer to .../fsl-release-bsp/fsl-imx-x11/conf/local.conf
 
     BBLAYERS = " \  
       ${BSPDIR}/sources/poky/meta \  
